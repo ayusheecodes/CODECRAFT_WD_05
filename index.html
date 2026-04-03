@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast | Premium Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="search-box">
+            <button class="location-btn" id="geo-btn"><i class="fa-solid fa-location-crosshairs"></i></button>
+            <input type="text" placeholder="Enter city name..." id="city-input">
+            <button class="search-btn" id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <div class="loader" id="loader">
+            <div class="spinner"></div>
+        </div>
+
+        <div class="error-msg" id="error-msg">
+            <p>City not found. Please try again!</p>
+        </div>
+
+        <main class="weather-card" id="weather-content">
+            <div class="current-weather">
+                <h1 id="city-name">--</h1>
+                <p id="date">Friday, 3 April</p>
+                <div class="weather-main">
+                    <img src="" alt="icon" id="weather-icon">
+                    <h2 id="temp">--°C</h2>
+                </div>
+                <p id="description">Clear Sky</p>
+            </div>
+
+            <div class="details-grid">
+                <div class="detail-item">
+                    <i class="fa-solid fa-droplet"></i>
+                    <span id="humidity">--%</span>
+                    <label>Humidity</label>
+                </div>
+                <div class="detail-item">
+                    <i class="fa-solid fa-wind"></i>
+                    <span id="wind">-- km/h</span>
+                    <label>Wind Speed</label>
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="forecast-container">
+                <h3>5-Day Forecast</h3>
+                <div class="forecast-list" id="forecast-list">
+                    </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
